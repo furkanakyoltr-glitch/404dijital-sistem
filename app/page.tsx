@@ -84,7 +84,6 @@ const PLAN_ADIMLARI = [
 ]
 
 const SORULAR = [
-  { q: '"3 ayda dönüşüm göremezsem paramı geri alırım" ne anlama geliyor, tam olarak?', a: '3 ay boyunca kampanyayı yönetiriz; görüşmede birlikte belirlediğimiz nitelikli lead hedefine ulaşamazsak, o ay için ödediğiniz yönetim ücretini iade ederiz. Reklam bütçesi bu garantinin dışındadır — o tamamen sizin platform hesabınızda kalır, biz asla elinize para geçirmeden, sizin adınıza açılmış hesaptan harcarız.' },
   { q: 'Daha önce bir ajansla çalıştım, parayı aldılar sonra ortadan kayboldular. Siz farklı mısınız?', a: 'Her hafta elle hazırladığımız raporu WhatsApp\'tan atıyoruz, sorularınıza 24 saat içinde dönüş garantisi veriyoruz. Reklam hesabınız sizin adınıza açılır — istediğiniz an erişiminizi geri alabilirsiniz, biz sadece yönetiriz.' },
   { q: 'Dekont veya fatura vermeyen, sözleşmesiz çalışan ajanslar gördüm. Sizde durum ne?', a: 'Her ödeme faturalıdır, her harcama raporludur. Sözleşmemiz net: süre, kapsam, garanti şartları yazılı olarak önceden belirlenir, elden/belgesiz ödeme talep etmeyiz.' },
   { q: 'Sektörümüzde deneyiminiz var mı?', a: 'Sağlık (sıkı reklam kurallarına tam uyumla), diş kliniği, e-ticaret, gayrimenkul, film prodüksiyon, eğitim, yayıncılık ve yerel hizmet işletmeleri dahil geniş bir portföyümüz var. Yukarıdaki hikayelerde gerçek müşterilerimizi inceleyebilirsiniz.' },
@@ -152,9 +151,6 @@ export default function HomePage() {
         </button>
         <p className={dark ? "text-gray-400 text-xs font-montserrat" : "text-[#999] text-xs font-montserrat"}>
           Formu doldur, ücretsiz reklam hesabı denetim raporunu hazırlayalım — spam aramamız yok, sadece sen uygun olduğunda 1 kez ararız.
-        </p>
-        <p className={dark ? "text-gray-500 text-xs font-montserrat font-semibold" : "text-[#777] text-xs font-montserrat font-semibold"}>
-          🛡️ 3 ayda hedef tutmazsa o ayın ücretini tam iade ediyoruz.
         </p>
       </form>
     ) : (
@@ -323,7 +319,6 @@ export default function HomePage() {
               {[
                 '30 dakikalık ücretsiz görüşme + reklam hesabınızın ücretsiz denetimi',
                 'Sektörünüze ve bütçenize özel, kanıta dayalı 3 aylık lead hedefi',
-                '3 ayda hedef tutmazsa o ayın yönetim ücreti tam iade',
               ].map((b, i) => (
                 <li key={i} className="flex items-start gap-3">
                   <span className="w-6 h-6 rounded-full bg-[#ffc107] text-black text-xs font-bold flex items-center justify-center flex-shrink-0 mt-0.5">{i + 1}</span>
@@ -348,13 +343,6 @@ export default function HomePage() {
                   <p className="text-[#555] font-montserrat text-xs leading-relaxed">Bizimle başlarsanız ilk ay boyunca direkt WhatsApp hattımızdan öncelikli, aynı gün yanıt garantisi.</p>
                 </div>
               </div>
-            </div>
-
-            <div className="bg-[#1a1a1a] rounded-xl p-6 mb-6">
-              <p className="text-[#ffc107] font-bebas text-lg tracking-wider mb-2">SONUÇ GARANTİMİZ</p>
-              <p className="text-white font-montserrat text-xs leading-relaxed">
-                Reklam bütçesi değil, bizim performansımız garanti kapsamında. Hedeflenen nitelikli lead sayısına ulaşamazsak, yönetim ücretinizi tam iade ediyoruz — sorgusuz.
-              </p>
             </div>
 
             <CTAForm />
@@ -426,7 +414,6 @@ export default function HomePage() {
           <div className="mt-14 pt-10 border-t border-white/10 text-left font-montserrat text-sm text-gray-400 leading-relaxed space-y-4">
             <p className="text-white font-semibold">Not:</p>
             <p>Buraya kadar okuduysan, muhtemelen yukarıdaki hikayelerden en az birinde kendini gördün. Biz de bunu biliyoruz, çünkü bu cümleleri onlarca kez duyduk.</p>
-            <p>Bu yüzden riski biz üstleniyoruz: 3 ayda hedeflediğimiz sonucu getiremezsek, o ayın ücretini geri alırsın. Kaybedecek bir şeyin yok.</p>
             <p className="text-white font-semibold">Not 2:</p>
             <p>Ayda sadece sınırlı sayıda yeni işletme alıyoruz çünkü her müşteriye gerçekten zaman ayırmak istiyoruz. Yer dolmadan formu doldur.</p>
           </div>

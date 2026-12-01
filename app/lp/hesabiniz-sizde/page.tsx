@@ -33,13 +33,11 @@ const NELER_VAR = [
   'Sektörünüze ve bütçenize özel, geçmiş kampanya verilerine dayanan gerçekçi 3 aylık nitelikli lead hedefi.',
   'Hangi reklamın kaç nitelikli lead getirdiğini her hafta gün gün gösteren şeffaf rapor.',
   'Reklam hesabınız baştan sona sizin adınıza — biz sadece yönetiriz, istediğiniz an erişiminizi geri alabilirsiniz.',
-  '3 ay boyunca hedeflediğimiz nitelikli lead sayısına ulaşamazsak, o ayın yönetim ücretini tam iade ediyoruz.',
 ]
 
 const SORULAR = [
   { q: 'Daha önce bir ajansla çalıştım, parayı aldılar sonra ortadan kayboldular. Siz farklı mısınız?', a: 'Her hafta elle hazırladığımız raporu WhatsApp\'tan atıyoruz, sorularınıza 24 saat içinde dönüş garantisi veriyoruz. Reklam hesabınız sizin adınıza açılır — istediğiniz an erişiminizi geri alabilirsiniz, biz sadece yönetiriz.' },
   { q: 'Dekont veya fatura vermeyen, sözleşmesiz çalışan ajanslar gördüm. Sizde durum ne?', a: 'Her ödeme faturalıdır, her harcama raporludur. Sözleşmemiz net: süre, kapsam, garanti şartları yazılı olarak önceden belirlenir, elden/belgesiz ödeme talep etmeyiz.' },
-  { q: '"3 ayda dönüşüm göremezsem paramı geri alırım" ne anlama geliyor, tam olarak?', a: '3 ay boyunca kampanyayı yönetiriz; görüşmede birlikte belirlediğimiz nitelikli lead hedefine ulaşamazsak, o ay için ödediğiniz yönetim ücretini iade ederiz. Reklam bütçesi bu garantinin dışındadır — o tamamen sizin platform hesabınızda kalır, biz asla elinize para geçirmeden, sizin adınıza açılmış hesaptan harcarız.' },
   { q: 'Sektörümüzde deneyiminiz var mı?', a: 'Sağlık (sıkı reklam kurallarına tam uyumla), diş kliniği, e-ticaret, gayrimenkul, film prodüksiyon ve yerel hizmet işletmeleri dahil geniş bir portföyümüz var. Yukarıdaki "Rakamlar Konuşur" bölümünde gerçek müşterilerimizi inceleyebilirsiniz.' },
   { q: 'Uzun vadeli sözleşmeye bağlanmak istemiyorum.', a: 'Zorunlu uzun vadeli sözleşme dayatmıyoruz. Sonuç veremiyorsak sizi tutmamızın bir anlamı yok — ayrılmak istediğiniz an serbestsiniz.' },
   { q: '"Ayda X lead garantisi" gibi abartılı vaatlerde bulunan ajanslardan çok yoruldum.', a: 'Biz tahmini rakam değil, geçmiş kampanya verilerimizi göstererek konuşuruz. Ücretsiz analiz görüşmesinde sektörünüze ve bütçenize göre gerçekçi bir hedef birlikte belirleriz — kanıtlanamayan hiçbir sayıyı ağzımıza almayız.' },
@@ -403,7 +401,6 @@ export default function HesabinizSizdeLP() {
                 {[
                   'Reklam hesabınız baştan sona sizin adınıza, siz her an erişebilirsiniz.',
                   'Her ödeme faturalı, hesabınız her zaman sizin kontrolünüzde.',
-                  '3 ayda hedeflenen nitelikli lead gelmezse yönetim ücreti iade.',
                   'Her hafta WhatsApp\'tan elle rapor, 24 saat içinde dönüş garantisi.',
                   'İstediğiniz an ayrılabilirsiniz, zorunlu uzun sözleşme yok.',
                 ].map((s, i) => (
@@ -466,7 +463,6 @@ export default function HesabinizSizdeLP() {
               {[
                 '30 dakikalık ücretsiz analiz görüşmesi + reklam hesabı kurulum şeffaflığı',
                 'Hesabınız sizin adınıza açılır, erişim her zaman sizde kalır',
-                '3 ayda hedef tutmazsa o ayın yönetim ücreti tam iade',
               ].map((b, i) => (
                 <li key={i} className="flex items-start gap-3">
                   <span className="w-6 h-6 rounded-full bg-[#ffc107] text-black text-xs font-bold flex items-center justify-center flex-shrink-0 mt-0.5">{i + 1}</span>
@@ -496,7 +492,7 @@ export default function HesabinizSizdeLP() {
             <div className="bg-[#1a1a1a] rounded-xl p-6 mb-6">
               <p className="text-[#ffc107] font-bebas text-lg tracking-wider mb-2">SONUÇ GARANTİMİZ</p>
               <p className="text-white font-montserrat text-xs leading-relaxed">
-                Hesabınız her zaman sizin adınıza, siz kontrolü asla kaybetmezsiniz. Buna ek olarak hedeflenen nitelikli lead sayısına ulaşamazsak, yönetim ücretinizi tam iade ediyoruz.
+                Hesabınız her zaman sizin adınıza, siz kontrolü asla kaybetmezsiniz.
               </p>
             </div>
 

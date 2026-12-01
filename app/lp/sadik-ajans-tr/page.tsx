@@ -33,12 +33,10 @@ const NELER_VAR = [
   'Sektörünüze ve bütçenize özel, geçmiş kampanya verilerine dayanan gerçekçi 3 aylık nitelikli lead hedefi.',
   'Hangi reklamın kaç nitelikli lead getirdiğini her hafta gün gün gösteren şeffaf rapor.',
   'Reklam hesabınız baştan sona sizin adınıza — biz sadece yönetiriz, istediğiniz an erişiminizi geri alabilirsiniz.',
-  '3 ay boyunca hedeflediğimiz nitelikli lead sayısına ulaşamazsak, o ayın yönetim ücretini tam iade ediyoruz.',
 ]
 
 const SORULAR = [
-  { q: 'Daha önce birçok ajans değiştirdim, siz neden farklı olacaksınız?', a: 'Çünkü biz ilişkiyi tek seferlik proje değil, uzun vadeli ortaklık olarak kuruyoruz. Markanızı, geçmiş verinizi gerçekten öğreniyoruz — her yıl sıfırdan başlamanıza gerek kalmıyor. 3 ay içinde hedeflenen sonucu getiremezsek yönetim ücretini iade ediyoruz, yani kalmamız için sonuç üretmek zorundayız.' },
-  { q: '"3 ayda dönüşüm göremezsem paramı geri alırım" ne anlama geliyor, tam olarak?', a: '3 ay boyunca kampanyayı yönetiriz; görüşmede birlikte belirlediğimiz nitelikli lead hedefine ulaşamazsak, o ay için ödediğiniz yönetim ücretini iade ederiz. Reklam bütçesi bu garantinin dışındadır — o tamamen sizin platform hesabınızda kalır, biz asla elinize para geçirmeden, sizin adınıza açılmış hesaptan harcarız.' },
+  { q: 'Daha önce birçok ajans değiştirdim, siz neden farklı olacaksınız?', a: 'Çünkü biz ilişkiyi tek seferlik proje değil, uzun vadeli ortaklık olarak kuruyoruz. Markanızı, geçmiş verinizi gerçekten öğreniyoruz — her yıl sıfırdan başlamanıza gerek kalmıyor.' },
   { q: 'Uzun vadeli sözleşmeye bağlanmak istemiyorum.', a: 'Zorunlu uzun vadeli sözleşme dayatmıyoruz. Sonuç veremiyorsak sizi tutmamızın bir anlamı yok — ayrılmak istediğiniz an serbestsiniz.' },
   { q: 'Dekont veya fatura vermeyen, sözleşmesiz çalışan ajanslar gördüm. Sizde durum ne?', a: 'Her ödeme faturalıdır, her harcama raporludur. Sözleşmemiz net: süre, kapsam, garanti şartları yazılı olarak önceden belirlenir, elden/belgesiz ödeme talep etmeyiz.' },
   { q: 'Sektörümüzde deneyiminiz var mı?', a: 'Sağlık (sıkı reklam kurallarına tam uyumla), diş kliniği, e-ticaret, gayrimenkul, film prodüksiyon ve yerel hizmet işletmeleri dahil geniş bir portföyümüz var. Yukarıdaki "Rakamlar Konuşur" bölümünde gerçek müşterilerimizi inceleyebilirsiniz.' },
@@ -408,7 +406,6 @@ export default function SadikAjansLP() {
               <ul className="space-y-4">
                 {[
                   'Markanızı, verinizi ve geçmişinizi öğrenip yıllarca aynı ekiple ilerliyoruz.',
-                  '3 ayda hedeflenen nitelikli lead gelmezse yönetim ücreti iade.',
                   'Zorunlu uzun sözleşme yok ama kalıcı olmak için çalışıyoruz, geçici değil.',
                   'Her ödeme faturalı, hesabınız her zaman sizin adınıza.',
                   'İstediğiniz an ayrılabilirsiniz — ama kimse ayrılmak istemiyor.',
@@ -472,7 +469,6 @@ export default function SadikAjansLP() {
               {[
                 '30 dakikalık ücretsiz analiz görüşmesi + mevcut ajans geçmişinizin değerlendirmesi',
                 'Markanıza özel uzun vadeli strateji planı',
-                '3 ayda hedef tutmazsa o ayın yönetim ücreti tam iade',
               ].map((b, i) => (
                 <li key={i} className="flex items-start gap-3">
                   <span className="w-6 h-6 rounded-full bg-[#ffc107] text-black text-xs font-bold flex items-center justify-center flex-shrink-0 mt-0.5">{i + 1}</span>
@@ -502,7 +498,7 @@ export default function SadikAjansLP() {
             <div className="bg-[#1a1a1a] rounded-xl p-6 mb-6">
               <p className="text-[#ffc107] font-bebas text-lg tracking-wider mb-2">SONUÇ GARANTİMİZ</p>
               <p className="text-white font-montserrat text-xs leading-relaxed">
-                İstikrar sözümüz garanti kapsamında: markanızı öğrenip uzun vadeli çalışırız. Buna ek olarak hedeflenen nitelikli lead sayısına ulaşamazsak, yönetim ücretinizi tam iade ediyoruz — sorgusuz.
+                İstikrar sözümüz garanti kapsamında: markanızı öğrenip uzun vadeli çalışırız.
               </p>
             </div>
 
